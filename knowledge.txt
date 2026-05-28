@@ -1,0 +1,9 @@
+Generative AI is used in chatbots, image generation, coding assistants, and research tools.
+
+LangGraph is a framework used to build multi-agent workflows using graphs instead of linear chains.
+
+RAG systems combine retrieval and generation using vector databases like FAISS or Chroma.
+
+LLMs like Llama and Mistral are open-source models used for building AI applications.
+
+Agentic AI systems use multiple agents to break tasks into steps and improve reasoning quality.
